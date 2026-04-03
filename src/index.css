@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+
+  --color-primary: #00307e;
+  --color-primary-container: #1a47a1;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #a5bcff;
+  
+  --color-secondary: #515d82;
+  --color-secondary-container: #c7d3fe;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #4e5b7f;
+
+  --color-tertiary: #5f2300;
+  --color-tertiary-container: #833400;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #ffa87f;
+
+  --color-surface: #f8f9fb;
+  --color-surface-container-low: #f2f4f6;
+  --color-surface-container: #eceef0;
+  --color-surface-container-high: #e6e8ea;
+  --color-surface-container-highest: #e0e3e5;
+  --color-surface-container-lowest: #ffffff;
+
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #434652;
+  --color-outline: #747783;
+  --color-outline-variant: #c4c6d4;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-on-surface font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
